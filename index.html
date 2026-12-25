@@ -65,8 +65,8 @@ dialog::backdrop{background:#04131af2}video{display:block;width:100%;max-height:
 <ol><li><a href="Tideline_Guide.html#1979">1979</a></li><li><a href="Tideline_Guide.html#1998">1998</a></li><li><a href="Tideline_Guide.html#2004">2004</a></li><li><a href="Tideline_Guide.html#2007">2007</a></li><li><a href="Tideline_Guide.html#2013">2013</a></li><li><a href="Tideline_Guide.html#2017">2017</a></li><li><a href="Tideline_Guide.html#2019">2019</a></li><li><a href="Tideline_Guide.html#2026">2026</a></li></ol></section>
 <footer><span>历史场景推演 · 岸线与建筑为近似复原</span><span><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>　/　<a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a></span></footer>
 </div>
-<dialog id="screen" aria-label="回潮宣传短片"><div class="more"><span>回潮　/　深圳湾 1979 — 2026</span><button aria-label="关闭短片" id="close">×</button></div><video id="film" controls playsinline muted preload="none" poster="bay.jpg" src="Tideline.mp4" aria-label="从 1979 年的海面到 2026 年的深圳湾，36 秒静音中文字幕短片"></video>
-<div class="more"><a href="Tideline.mp4" download>下载短片 ↓</a><a href="Tideline_Guide.html">进入导览 →</a></div></dialog>
+<dialog id="screen" aria-label="回潮宣传短片"><div class="more"><span>回潮　/　深圳湾 1979 — 2026</span><button aria-label="关闭短片" id="close">×</button></div><video id="film" controls playsinline preload="none" poster="bay.jpg" src="Tideline.mp4?v=score1" aria-label="从 1979 年的海面到 2026 年的深圳湾，36 秒原创配乐中文字幕短片"></video>
+<div class="more"><a href="Tideline.mp4?v=score1" download>下载短片 ↓</a><a href="Tideline_Guide.html">进入导览 →</a></div></dialog>
 <script>
 const modal=document.getElementById('screen'),film=document.getElementById('film');
 document.getElementById('play').onclick=()=>{modal.showModal();film.play().catch(()=>{});};

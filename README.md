@@ -1,6 +1,6 @@
 # 回潮 · 深圳湾　TIDELINE
 
-**1979 — 2026**　｜　[在线探索](https://Pikapika260214.github.io/shenzhen-tideline/)　·　[36 秒短片](https://Pikapika260214.github.io/shenzhen-tideline/Tideline.mp4)　·　[Windows 下载](https://Pikapika260214.github.io/shenzhen-tideline/Tideline-Windows.zip)
+**1979 — 2026**　｜　[在线探索](https://Pikapika260214.github.io/shenzhen-tideline/)　·　[36 秒短片](https://Pikapika260214.github.io/shenzhen-tideline/Tideline.mp4?v=score1)　·　[Windows 下载](https://Pikapika260214.github.io/shenzhen-tideline/Tideline-Windows.zip)
 
 [![从湖面望向中国华润大厦，深圳湾人才公园 3D 场景](bay.jpg)](https://Pikapika260214.github.io/shenzhen-tideline/)
 
@@ -14,7 +14,7 @@ A spatial history of Shenzhen Bay, told through eight years and twelve landmarks
 - [看 2007 年的内湖](https://Pikapika260214.github.io/shenzhen-tideline/Tideline_Guide.html#2007)，点击赛场标注了解那年的摩托艇比赛。
 - [走进文化广场](https://Pikapika260214.github.io/shenzhen-tideline/Tideline_Guide.html)，点北馆，再换个角度找倚虹石。
 
-网页导览含 26 张固定视图，可以点选地标、切换年份。桌面版实时渲染，支持环绕、变焦、漫步和建筑高度来源查询。宣传片取自桌面版渲染器，全片有中文字幕，适合静音观看。
+网页导览含 26 张固定视图，可以点选地标、切换年份。桌面版实时渲染，支持环绕、变焦、漫步和建筑高度来源查询。宣传片取自桌面版渲染器，配有原创器乐和中文字幕。
 
 ## 运行桌面版
 
